@@ -1,4 +1,4 @@
-- 2016 http://rainylog.com/
+- 2016 http://rainylog.com/ http://rainylog.com/post/markdown-tutorial/
 - 2015-08 https://github.com/SalGnt/cscs http://top.jobbole.com/23896/
 - 2015-05 http://confluence.tibco.com/display/pubs/Markdown+Guide linked here
 - 2015-06 http://wiki.fierylab.com/docs-html/Standards/Markdown%20Style%20Guide.html linked here, `fierylab.com` is a domain proxy by PERFECT PRIVACY, LLC 

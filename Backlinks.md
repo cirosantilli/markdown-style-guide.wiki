@@ -1,5 +1,5 @@
--2017-08 10.21.180.212:8080/KronosS/Documents/tree/master/md
-/markdown-style-guide/ Interesting. What is that?
+- 2017-08 10.21.180.212:8080/KronosS/Documents/tree/master/md
+Interesting. What is that?
 - 2017 http://cscloud-dev.huawei.com/cscloud-devops/index TODO what is cscloud
 - 2016 http://rainylog.com/ http://rainylog.com/post/markdown-tutorial/
 - 2015 http://blog.csdn.net/gw569453350game/article/details/46532543

@@ -8,3 +8,5 @@ List of users:
 
 - [cirosantilli](https://github.com/cirosantilli)
 - [sshbio](https://github.com/sshbio)
+
+A few more likely users deduced from backlinks: https://github.com/cirosantilli/markdown-style-guide/wiki/Backlinks

@@ -1,4 +1,5 @@
-- 2018-11 https://openearth.community/wiki/coding-standards they're not open enough to let me see their wiki without login though >:-)
+- 2019-02 https://hackettyu.com/
+ 2018-11 https://openearth.community/wiki/coding-standards they're not open enough to let me see their wiki without login though >:-)
 - 2017-08
     - 10.21.180.212:8080/KronosS/Documents/tree/master/md
 Interesting, internal net of some Khronos implementer.
